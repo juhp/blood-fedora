@@ -2,12 +2,12 @@
 # std-store libs cannot be stripped
 %global __strip /bin/true
 
-%bcond boot 1
+%bcond boot 0
 %global bootver %{version}
 
 Name:           blood
 Version:        0.0.23
-Release:        0.1%{?dist}
+Release:        0.2%{?dist}
 Summary:        A stupidly fast language for building anything
 
 License:        MIT
@@ -73,7 +73,10 @@ ln -s ../%{_lib}/blood/blood %{buildroot}%{_bindir}
 
 
 %changelog
-* Fri Dec 25 2026 Jens Petersen <petersen@redhat.com> - 0.0.23-0.5
+* Fri Dec 25 2026 Jens Petersen <petersen@redhat.com> - 0.0.23-0.2
+- rebuild without bootstrap
+
+* Fri Dec 25 2026 Jens Petersen <petersen@redhat.com> - 0.0.23-0.1
 - https://github.com/anomalyco/blood/releases/tag/v0.0.23
 
 * Fri Dec 25 2026 Jens Petersen <petersen@redhat.com> - 0.0.22
