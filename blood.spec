@@ -6,8 +6,8 @@
 %global bootver %{version}
 
 Name:           blood
-Version:        0.0.23
-Release:        0.2%{?dist}
+Version:        0.0.24
+Release:        1%{?dist}
 Summary:        A stupidly fast language for building anything
 
 License:        MIT
@@ -58,8 +58,9 @@ time ./blood build --std-store std-store
 
 %install
 %global blooddir %{_libdir}/blood
-mkdir -p %{buildroot}%{blooddir}
+mkdir -p %{buildroot}%{blooddir}/share
 cp -pr blood std-store %{buildroot}%{blooddir}
+cp -pr releases/migrations %{buildroot}%{blooddir}/share
 
 mkdir %{buildroot}%{_bindir}
 ln -s ../%{_lib}/blood/blood %{buildroot}%{_bindir}
@@ -73,6 +74,9 @@ ln -s ../%{_lib}/blood/blood %{buildroot}%{_bindir}
 
 
 %changelog
+* Sun Dec 27 2026 Jens Petersen <petersen@redhat.com> - 0.0.24-1
+- https://github.com/anomalyco/blood/releases/tag/v0.0.24
+
 * Fri Dec 25 2026 Jens Petersen <petersen@redhat.com> - 0.0.23-0.2
 - rebuild without bootstrap
 
