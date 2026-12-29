@@ -6,7 +6,7 @@
 %global bootver %{version}
 
 Name:           blood
-Version:        0.0.25
+Version:        0.0.26
 Release:        1%{?dist}
 Summary:        A stupidly fast language for building anything
 
@@ -74,6 +74,9 @@ ln -s ../%{_lib}/blood/blood %{buildroot}%{_bindir}
 
 
 %changelog
+* Tue Dec 29 2026 Jens Petersen <petersen@redhat.com> - 0.0.26-1
+- https://github.com/anomalyco/blood/releases/tag/v0.0.26
+
 * Sun Dec 27 2026 Jens Petersen <petersen@redhat.com> - 0.0.25-1
 - https://github.com/anomalyco/blood/releases/tag/v0.0.25
 
